@@ -1,0 +1,2 @@
+Kraninn á að geta tekist á við þrautum sem eiga að reyna mikið á kranann 
+1.brautinjónas þá á kraninn að keyra upp brekku og uppá pall, taka upp lóð og keyra af pallinum niður brekkuna og setja lóðina ofan á kassa sem er jafn breiður og lóðin. þetta ferli heldur áfram nema lóðirnar verða alltaf þyngri og þyngri.
