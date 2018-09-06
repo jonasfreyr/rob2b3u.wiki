@@ -2,4 +2,5 @@
 
 <h3>30/8</h3>Ég og Alexander komumst að þeirri sameiginlegri niðurstöðu að við viljum gera crawler crane sem er stýrður af farstýringu. Róbotinn á að geta lyft töluverðari þyngt. Við kynntum okkur líka aðeins betur Vex Coding studio-ið.
 
+<h3>3/9</h3> Ég hannaði braut fyrir róbot sem hann á að lyfta lóðum hinum megin við vegg.
 
