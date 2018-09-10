@@ -8,4 +8,4 @@
 Í dag hannaði ég fyrstu brautina og þrautin á henni er að þú keyrir upp brekku uppá pall og þaðann krækir þú krókinum í lóð sem þú lyftir upp, síðan keyrir þú af pallinum niður brekkuna og lætur lóðina ofan á kassa sem er jafn breiður og lóðin, þetta ferli heldur áfram þú sækir nýja og nýja lóð sem verða alltaf þyngri og þyngri.
 
 ### 10.9.2018 ###
-Í dag fann ég formúlu til að reikna ballast á krananum og reiknaði hversu mörg kg í ballast kranin þyrfti ef hann gæti lyft 5kg, síðan bjó ég til aðra þraut fyrir kranann.
+Í dag fann ég formúlu til að reikna ballast á krananum og reiknaði hversu mörg kg í ballast kraninn þyrfti ef hann myndi lyfta 5kg, síðan bjó ég til aðra þraut fyrir kranann.
