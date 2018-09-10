@@ -4,3 +4,7 @@
 
 <h3>3/9</h3> Ég hannaði braut fyrir róbot sem hann á að lyfta lóðum hinum megin við vegg.
 
+<h3>6/9</h3> Ég gerði gant rit yfir því sem við munum gera yfir önnina.
+
+<h3>10/9</h3> Ég skrifaði meira í skýrsluni um róbotinn.
+
