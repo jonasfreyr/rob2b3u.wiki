@@ -2,7 +2,7 @@ Róbotinn er Crawler krani semsagt hann er á beltum og er með einn langann arm
 
 Við ætlum að reikna út hversu mikinn ballast það þarf fyrir einhverja ákveðna þyngd. Sjá formúlu <a href="https://github.com/jonasfreyr/rob2b3u/blob/master/Form%C3%BAla%20fyrir%20ballast.png">hér</a> Við ákvöðum að gera crana því við vorum að vinna við bygginga vinnu um sumarið og okkur fannst þeir áhugaverðir. Við ákvöðum að hafa kranann á beltum því þau voru til svo okkur fannst hann eigi vera á þeim. Kraninn á að geta verið stýrður af farstýringu en við munum örugglega hanna þrautir þar sem kraninn á að keyra sjálfur, við munum setja fleirri sensora til þess.
 
-Planið um hvernig hann á að krækja í hlutum er kannski að hafa segul en hann getur verið svo aumur svo við ætlum bara að hafa krók sem krækir í, en þá þurfum við að krækja á lóðirnar.
+Planið um hvernig hann á að krækja í hlutum er kannski að hafa segul en hann getur verið of aumur svo við ætlum bara að hafa krók sem krækir í, en þá þurfum við að krækja á lóðirnar. 
 
 
 
